@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "timestamp": "2026-07-11T09:05:56.029273+00:00",
+    "backend": "Falcon-512 (liboqs)",
+    "falcon_available": true,
+    "platform": "Intel64 Family 6 Model 78 Stepping 3, GenuineIntel",
+    "os": "Windows 10",
+    "python": "3.12.3"
+  },
+  "timing": {
+    "keygen": {
+      "n": 50,
+      "mean": 18.3001,
+      "std": 5.793,
+      "min": 10.583,
+      "max": 33.6775,
+      "p50": 16.8713,
+      "p95": 32.4202,
+      "p99": 33.6775,
+      "throughput_per_sec": 55
+    },
+    "eval": {
+      "n": 1000,
+      "mean": 0.6736,
+      "std": 0.2774,
+      "min": 0.4357,
+      "max": 3.2769,
+      "p50": 0.5959,
+      "p95": 1.1373,
+      "p99": 1.6135,
+      "throughput_per_sec": 1485
+    },
+    "verify": {
+      "n": 1000,
+      "mean": 0.167,
+      "std": 0.0796,
+      "min": 0.1033,
+      "max": 0.7201,
+      "p50": 0.116,
+      "p95": 0.2544,
+      "p99": 0.5544,
+      "throughput_per_sec": 5987
+    }
+  },
+  "sizes": {
+    "output_bytes": 32,
+    "proof": {
+      "min": 647,
+      "max": 662,
+      "mean": 655.2,
+      "std": 2.2
+    },
+    "pk": {
+      "min": 897,
+      "max": 897,
+      "mean": 897,
+      "std": 0.0
+    },
+    "sk": {
+      "min": 1281,
+      "max": 1281,
+      "mean": 1281,
+      "std": 0.0
+    },
+    "n_samples": 1000
+  },
+  "uniqueness": {
+    "total_tests": 50,
+    "violations": 0,
+    "passed": true,
+    "reps_per_test": 50
+  },
+  "randomness": {
+    "n_outputs": 1000,
+    "bit_frequency": 0.49918,
+    "avalanche_mean": 128.2,
+    "avalanche_pass": true,
+    "frequency_pass": true
+  },
+  "sortition": {
+    "n_slots": 500,
+    "total_blocks": 500,
+    "missed_slots": 0,
+    "miss_rate_pct": 0.0,
+    "max_bias": 0.0748,
+    "validators": [
+      {
+        "vid": 0,
+        "stake_frac": 0.1724,
+        "win_rate": 0.186,
+        "deviation": 0.0136
+      },
+      {
+        "vid": 1,
+        "stake_frac": 0.3448,
+        "win_rate": 0.27,
+        "deviation": 0.0748
+      },
+      {
+        "vid": 2,
+        "stake_frac": 0.2586,
+        "win_rate": 0.306,
+        "deviation": 0.0474
+      },
+      {
+        "vid": 3,
+        "stake_frac": 0.1379,
+        "win_rate": 0.15,
+        "deviation": 0.0121
+      },
+      {
+        "vid": 4,
+        "stake_frac": 0.0862,
+        "win_rate": 0.088,
+        "deviation": 0.0018
+      }
+    ],
+    "proof_size_max": 660,
+    "proof_size_mean": 654.9
+  }
+}
